@@ -111,6 +111,6 @@ Notebook 01 runs in under a minute. Notebook 02 takes about three minutes on two
 
 ## Background
 
-This project extends the approach of my final assignment for the GCI World 2026 program (University of Tokyo). The course data is private and is not used or shared here; everything in this repository runs on public data. I used Claude (Anthropic) as a coding and writing assistant; the analysis choices and conclusions are mine.
+This project extends the approach of my final assignment for the GCI World 2026 program (University of Tokyo). The course data is private and is not used or shared here; everything in this repository runs on public data.
 
 Code is released under the MIT License. The datasets keep their own licenses (see `data/README.md`).

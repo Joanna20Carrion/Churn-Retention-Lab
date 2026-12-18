@@ -1,0 +1,14 @@
+# Tested with Python 3.13
+pandas>=2.2
+numpy>=2.0
+scikit-learn>=1.5
+lightgbm>=4.5
+xgboost>=2.1
+catboost>=1.2.7
+shap>=0.46
+matplotlib>=3.9
+pyarrow>=17
+requests>=2.31
+jupyterlab>=4.2
+nbclient>=0.10
+pytest>=8.0

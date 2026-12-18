@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
+catboost_info/
+# Orange Belgium data: CC BY-NC-ND, not redistributed. Use scripts/download_orange.py
+data/external/
